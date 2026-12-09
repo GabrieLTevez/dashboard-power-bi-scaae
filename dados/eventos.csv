@@ -1,0 +1,25 @@
+evento_id,nome,tipo,data,cidade,vagas,inscritos,presentes
+EVT-01,Semana de Tecnologia UFU,Palestra,2025-03-10,Uberlândia,300,287,241
+EVT-02,Workshop de Python para Dados,Workshop,2025-03-22,Uberlândia,60,58,52
+EVT-03,Minicurso de Git e GitHub,Minicurso,2025-04-05,Uberlândia,80,76,69
+EVT-04,Hackathon FACOM 24h,Hackathon,2025-04-26,Uberlândia,120,118,109
+EVT-05,Palestra: Carreiras em TI,Palestra,2025-05-08,Uberlândia,250,231,198
+EVT-06,Workshop de Power BI,Workshop,2025-05-24,Uberlândia,60,60,57
+EVT-07,Feira de Tecnologia e Inovação,Feira de Tecnologia,2025-06-14,Uberlândia,500,472,388
+EVT-08,Minicurso de SQL na Prática,Minicurso,2025-06-28,Uberlândia,80,79,71
+EVT-09,Palestra: IA no Dia a Dia,Palestra,2025-08-09,Uberlândia,300,294,262
+EVT-10,Workshop de JavaScript Moderno,Workshop,2025-08-23,Uberlândia,60,57,51
+EVT-11,Hackathon de Dados Abertos,Hackathon,2025-09-13,Uberlândia,100,96,88
+EVT-12,Minicurso de Cloud AWS,Minicurso,2025-09-27,Uberlândia,80,74,66
+EVT-13,Palestra: Mercado de BI,Palestra,2025-10-11,Uberlândia,250,243,211
+EVT-14,Workshop de DAX Avançado,Workshop,2025-10-25,Uberlândia,50,49,46
+EVT-15,Feira de Estágios UFU,Feira de Tecnologia,2025-11-08,Uberlândia,400,381,322
+EVT-16,Minicurso de Python e Django,Minicurso,2025-11-22,Uberlândia,80,78,70
+EVT-17,Palestra: Ética em IA,Palestra,2026-02-07,Uberlândia,200,187,159
+EVT-18,Workshop de Visualização de Dados,Workshop,2026-02-21,Uberlândia,60,59,54
+EVT-19,Hackathon de Inovação Algar,Hackathon,2026-03-14,Uberlândia,120,115,104
+EVT-20,Minicurso de Power BI na Prática,Minicurso,2026-03-28,Uberlândia,80,80,75
+EVT-21,Palestra: Dados e Marketing,Palestra,2026-04-11,Uberlândia,250,238,205
+EVT-22,Workshop de SQL Otimizado,Workshop,2026-04-25,Uberlândia,60,58,53
+EVT-23,Feira de Tecnologia 2026,Feira de Tecnologia,2026-05-16,Uberlândia,500,489,421
+EVT-24,Minicurso de Git Avançado,Minicurso,2026-05-30,Uberlândia,80,77,69
